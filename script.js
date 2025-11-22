@@ -1,0 +1,1 @@
+fetch('http://localhost:8080/users').then(r=>r.json()).then(console.log)
